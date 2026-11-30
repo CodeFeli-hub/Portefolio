@@ -18,12 +18,16 @@
 <body>
     <header class="top"><a class="logo" href="index.html">Daniela Felício</a>
         <nav><a href="index.html">Apresentação</a><a href="expresso.html">Expresso</a><a href="pme-magazine.html"
-                class=on>PME Magazine</a><a href="publico.html">Público</a><a href="visao.html">Visão</a></nav><label
-            class="mobile-nav"><select aria-label="Navegar para outra página">
-                <option value="index.html">Apresentação</option><option value="expresso.html">Expresso</option>
-                <option value="pme-magazine.html" selected>PME Magazine</option><option value="publico.html">Público</option>
-                <option value="visao.html">Visão</option>
-            </select></label><button id="tg" aria-label="Alternar modo escuro">◐</button>
+                class=on>PME Magazine</a><a href="publico.html">Público</a><a href="visao.html">Visão</a></nav><div
+            class="mobile-nav">
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="mobile-menu"
+                aria-expanded="false"><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></button>
+            <div class="mobile-menu" id="mobile-menu" hidden>
+                <a href="index.html">Apresentação</a><a href="expresso.html">Expresso</a>
+                <a class="current" href="pme-magazine.html" aria-current="page">PME Magazine</a>
+                <a href="publico.html">Público</a><a href="visao.html">Visão</a>
+            </div>
+        </div><button id="tg" aria-label="Alternar modo escuro">◐</button>
     </header>
     <section class="wrap pagehead">
         <p class="kick">Experiência</p>

@@ -1,8 +1,22 @@
 const r = document.documentElement;
-const pageSelect = document.querySelector(".mobile-nav select");
-if (pageSelect) {
-  pageSelect.addEventListener("change", () => {
-    if (pageSelect.value) window.location.href = pageSelect.value;
+const mobileNav = document.querySelector(".mobile-nav");
+if (mobileNav) {
+  const menuButton = mobileNav.querySelector(".menu-toggle");
+  const menu = mobileNav.querySelector(".mobile-menu");
+  const setMenuOpen = (open) => {
+    menu.hidden = !open;
+    menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  };
+  menuButton.addEventListener("click", () => setMenuOpen(menu.hidden));
+  document.addEventListener("click", (event) => {
+    if (!mobileNav.contains(event.target)) setMenuOpen(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !menu.hidden) {
+      setMenuOpen(false);
+      menuButton.focus();
+    }
   });
 }
 document.getElementById("tg").onclick = () => {
