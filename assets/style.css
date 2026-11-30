@@ -462,6 +462,9 @@ footer {
   opacity: 1;
   transform: none;
 }
+.mobile-nav {
+  display: none;
+}
 @media (max-width: 800px) {
   .hero,
   .feature {
@@ -597,7 +600,4 @@ footer {
   margin: 24px auto;
   max-width: 1112px;
   color: var(--fg);
-}
-.mobile-nav {
-  display: none;
 }
