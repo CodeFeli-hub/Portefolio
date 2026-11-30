@@ -1,4 +1,10 @@
 const r = document.documentElement;
+const pageSelect = document.querySelector(".mobile-nav select");
+if (pageSelect) {
+  pageSelect.addEventListener("change", () => {
+    if (pageSelect.value) window.location.href = pageSelect.value;
+  });
+}
 document.getElementById("tg").onclick = () => {
   const d = r.dataset.t === "dark";
   r.dataset.t = d ? "light" : "dark";
